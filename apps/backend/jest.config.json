@@ -1,0 +1,17 @@
+{
+  "preset": "ts-jest",
+  "testEnvironment": "node",
+  "testMatch": ["<rootDir>/src/**/*.test.ts"],
+  "setupFilesAfterEnv": ["<rootDir>/jest.setup.ts"],
+  "reporters": ["default"],
+  "coverageReporters": ["text", "html"],
+  "coverageDirectory": "coverage",
+  "collectCoverageFrom": ["src/**/*.ts"],
+  "restoreMocks": true,
+  "testPathIgnorePatterns": ["<rootDir>/node_modules/"],
+  "transformIgnorePatterns": ["<rootDir>/node_modules/(?!(shared)/)"],
+  "coveragePathIgnorePatterns": ["<rootDir>/node_modules/"],
+  "moduleNameMapper": {
+    "^shared$": "<rootDir>/../../packages/shared/src/index.ts"
+  }
+}

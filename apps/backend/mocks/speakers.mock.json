@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dfed351e-0953-4d31-9856-1f56bcbfe939",
+    "name": "Dr. Jane Doe",
+    "title": "VP of Engineering, Example Corp",
+    "bio": "Expert in serverless architectures and cloud-native development.",
+    "image": "..."
+  },
+  {
+    "id": "c5d8a3ef-3391-4fbc-8ad1-07c5db391fa4",
+    "name": "John Smith",
+    "title": "AI/ML Specialist, Tech Innovations",
+    "bio": "Specializes in building AI/ML solutions on AWS.",
+    "image": "..."
+  }
+]

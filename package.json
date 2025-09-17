@@ -1,0 +1,56 @@
+{
+  "name": "eventflow",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SnapSoft Backend leaning Full-stack Homework - EventFlow",
+  "packageManager": "pnpm@9.15.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "install:all": "pnpm install --recursive",
+    "dev": "pnpm --filter shared build && concurrently \"pnpm run dev:backend\" \"pnpm run dev:frontend\"",
+    "dev:hybrid": "pnpm --filter shared build && concurrently \"pnpm run docker:mongo\" \"pnpm --filter shared watch\" \"pnpm run dev:backend\" \"pnpm run dev:frontend\"",
+    "dev:hybrid:stop": "pnpm run docker:mongo:stop",
+    "dev:local": "pnpm --filter shared build && concurrently \"pnpm run dev:backend\" \"pnpm run dev:frontend\"",
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "build": "pnpm --filter shared build && pnpm --filter backend build && pnpm --filter frontend build",
+    "build:backend": "pnpm --filter shared build && pnpm --filter backend build",
+    "build:frontend": "pnpm --filter shared build && pnpm --filter frontend build",
+    "start": "pnpm --filter backend start",
+    "test": "pnpm --filter backend test && pnpm --filter frontend test",
+    "lint": "pnpm --filter shared lint && pnpm --filter backend lint && pnpm --filter frontend lint",
+    "lint-fix": "pnpm --filter shared lint-fix && pnpm --filter backend lint-fix && pnpm --filter frontend lint-fix",
+    "type-check": "pnpm --filter backend type-check && pnpm --filter frontend type-check",
+    "docker:dev": "docker-compose -f docker-compose.dev.yml --profile frontend up --build",
+    "docker:dev:detached": "docker-compose -f docker-compose.dev.yml --profile frontend up --build -d",
+    "docker:backend": "docker-compose -f docker-compose.dev.yml up mongodb backend --build",
+    "docker:backend:detached": "docker-compose -f docker-compose.dev.yml up mongodb backend --build -d",
+    "docker:mongo": "docker-compose -f docker-compose.dev.yml up mongodb -d",
+    "docker:mongo:stop": "docker-compose -f docker-compose.dev.yml stop mongodb",
+    "docker:prod": "docker-compose -f docker-compose.prod.yml up --build",
+    "docker:prod:detached": "docker-compose -f docker-compose.prod.yml up --build -d",
+    "docker:stop": "docker-compose -f docker-compose.dev.yml down",
+    "docker:stop:backend": "docker-compose -f docker-compose.dev.yml down",
+    "docker:stop:frontend": "docker-compose -f docker-compose.dev.yml --profile frontend down",
+    "docker:stop:prod": "docker-compose -f docker-compose.prod.yml down",
+    "docker:clean": "docker-compose -f docker-compose.dev.yml down -v --rmi all",
+    "docker:clean:prod": "docker-compose -f docker-compose.prod.yml down -v --rmi all",
+    "docker:logs": "docker-compose -f docker-compose.dev.yml logs -f",
+    "docker:logs:prod": "docker-compose -f docker-compose.prod.yml logs -f",
+    "docker:mongo:admin": "docker-compose -f docker-compose.dev.yml --profile admin up mongo-express",
+    "docker:frontend": "docker-compose -f docker-compose.dev.yml --profile frontend up frontend --build"
+  },
+  "devDependencies": {
+    "concurrently": "8.2.2",
+    "turbo": "2.5.6"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "author": "r.pakai@gmail.com",
+  "license": "MIT"
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "549244a3-6ab5-493a-879d-e70f5fd2bb18",
+    "title": "AWS Cloud Innovators Summit 2025",
+    "subtitle": "Explore the future of cloud computing",
+    "description": "Join us for the AWS Cloud Innovators Summit 2025, a one-day event focused on the latest in cloud computing, AI/ML, and serverless technologies.",
+    "isVIP": false,
+    "hero": {
+      "image": "...",
+      "cta": "Register Now"
+    },
+    "date": "2025-10-26",
+    "location": {
+      "city": "Las Vegas",
+      "venue": "The Venetian Resort",
+      "address": "3355 Las Vegas Blvd S, Las Vegas, NV 89109, USA"
+    },
+    "organizer": {
+      "id": "e710770e-6d0a-4fbc-a621-0f30f5ac65b4",
+      "name": "Snapsoft",
+      "img": "..."
+    },
+    "sessions": [
+      {
+        "id": "ee1b31fd-488a-4f3f-981c-a62403b2d1bd",
+        "title": "Building Serverless Applications with AWS Lambda",
+        "from": "2025-10-26T10:00:00.000Z",
+        "to": "2025-10-26T11:00:00.000Z",
+        "speakerId": "dfed351e-0953-4d31-9856-1f56bcbfe939",
+        "description": "Learn how to build scalable and cost-effective serverless applications using AWS Lambda and other services.",
+        "level": "Intermediate",
+        "track": "Serverless",
+        "room": "Venetian Ballroom A"
+      },
+      {
+        "id": "f34b1e79-82c4-44b6-92c2-9a71b0e2a4d7",
+        "title": "Advanced AI/ML on AWS: From Zero to Hero",
+        "from": "2025-10-26T11:00:00.000Z",
+        "to": "2025-10-26T12:00:00.000Z",
+        "speakerId": "c5d8a3ef-3391-4fbc-8ad1-07c5db391fa4",
+        "description": "Dive deep into advanced AI/ML techniques using AWS services like SageMaker, Rekognition, and Comprehend.",
+        "level": "Intermediate",
+        "track": "Serverless",
+        "room": "Venetian Ballroom B"
+      }
+    ],
+    "registration": {
+      "openDate": "2025-08-01",
+      "closeDate": "2025-10-20",
+      "earlyBirdDeadline": "2025-08-02",
+      "fee": 99.0,
+      "earlyBirdDiscount": 20.0
+    },
+    "layoutId": "3b16bad7-a9fe-4e3e-b8ba-fbadfb63461f"
+  },
+  {
+    "id": "8c92f4e1-3d77-4a2b-9f45-1a8e7c6d4b9e",
+    "title": "Cloud Security & DevOps Excellence 2025",
+    "subtitle": "Master cloud security and DevOps best practices",
+    "description": "A comprehensive workshop focusing on cloud security frameworks, DevOps automation, and infrastructure as code. Perfect for security professionals and DevOps engineers looking to enhance their cloud expertise.",
+    "isVIP": true,
+    "hero": {
+      "image": "...",
+      "cta": "Secure Your Spot"
+    },
+    "date": "2025-11-15",
+    "location": {
+      "city": "Las Vegas",
+      "venue": "The Venetian Resort",
+      "address": "3355 Las Vegas Blvd S, Las Vegas, NV 89109, USA"
+    },
+    "organizer": {
+      "id": "e710770e-6d0a-4fbc-a621-0f30f5ac65b4",
+      "name": "Snapsoft",
+      "img": "..."
+    },
+    "sessions": [
+      {
+        "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "title": "Zero Trust Architecture in the Cloud",
+        "from": "2025-11-15T09:00:00.000Z",
+        "to": "2025-11-15T10:30:00.000Z",
+        "speakerId": "dfed351e-0953-4d31-9856-1f56bcbfe939",
+        "description": "Implementing Zero Trust security models in cloud environments with practical examples and case studies.",
+        "level": "Advanced",
+        "track": "Security",
+        "room": "Venetian Ballroom A"
+      },
+      {
+        "id": "b2c3d4e5-f6g7-8901-bcde-f23456789012",
+        "title": "Infrastructure as Code with Terraform & AWS",
+        "from": "2025-11-15T11:00:00.000Z",
+        "to": "2025-11-15T12:30:00.000Z",
+        "speakerId": "c5d8a3ef-3391-4fbc-8ad1-07c5db391fa4",
+        "description": "Master infrastructure automation using Terraform for AWS cloud deployments, including best practices and advanced patterns.",
+        "level": "Intermediate",
+        "track": "DevOps",
+        "room": "Venetian Ballroom B"
+      },
+      {
+        "id": "c3d4e5f6-g7h8-9012-cdef-345678901234",
+        "title": "CI/CD Pipeline Security & Compliance",
+        "from": "2025-11-15T14:00:00.000Z",
+        "to": "2025-11-15T15:30:00.000Z",
+        "speakerId": "dfed351e-0953-4d31-9856-1f56bcbfe939",
+        "description": "Securing your CI/CD pipelines with automated compliance checks, vulnerability scanning, and secure deployment practices.",
+        "level": "Advanced",
+        "track": "Security",
+        "room": "Venetian Ballroom A"
+      }
+    ],
+    "registration": {
+      "openDate": "2025-09-01",
+      "closeDate": "2025-11-10",
+      "earlyBirdDeadline": "2025-09-02",
+      "fee": 299.0,
+      "earlyBirdDiscount": 50.0
+    },
+    "layoutId": "3b16bad7-a9fe-4e3e-b8ba-fbadfb63461f"
+  }
+]

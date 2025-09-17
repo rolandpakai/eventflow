@@ -1,0 +1,50 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Frontend for EventFlow application using React, TypeScript, Tailwindcss and Vite",
+  "type": "module",
+  "author": "r.pakai@gmail.com",
+  "scripts": {
+    "dev": "vite",
+    "dev:docker": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint-fix": "eslint . --fix"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "7.0.1",
+    "@fortawesome/free-solid-svg-icons": "7.0.1",
+    "@fortawesome/react-fontawesome": "3.0.2",
+    "axios": "1.6.2",
+    "shared": "workspace:*",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-router-dom": "7.8.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@types/jest": "30.0.0",
+    "@types/react": "19.1.1",
+    "@types/react-dom": "19.1.1",
+    "@types/supertest": "6.0.3",
+    "@vitejs/plugin-react": "4.2.1",
+    "autoprefixer": "10.4.16",
+    "eslint": "^8.57.1",
+    "eslint-plugin-react-hooks": "4.6.0",
+    "eslint-plugin-react-refresh": "0.4.5",
+    "globals": "^15.12.0",
+    "jest": "30.1.3",
+    "mongodb-memory-server": "10.2.0",
+    "postcss": "8.4.32",
+    "supertest": "7.1.4",
+    "tailwindcss": "3.3.6",
+    "ts-jest": "29.4.1",
+    "typescript": "5.2.2",
+    "typescript-eslint": "^8.42.0",
+    "vite": "5.0.8",
+    "vitest": "1.0.4"
+  }
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "3b16bad7-a9fe-4e3e-b8ba-fbadfb63461f",
+    "name": "Standard Event Layout",
+    "description": "Standard layout for general tech events and conferences",
+    "components": [
+      {
+        "id": "2d216477-3915-4ff4-bcd2-b83b6643a0e1",
+        "type": "Section",
+        "data": {
+          "direction": "col"
+        },
+        "components": [
+          {
+            "id": "3eb01bf8-de02-49bf-9d76-7ff11212290c",
+            "type": "Heading",
+            "data": {
+              "text": "About the Summit",
+              "level": "h2"
+            },
+            "components": []
+          },
+          {
+            "id": "4498c31f-f360-4cf7-b4a7-0743bca40793",
+            "type": "Paragraph",
+            "data": {
+              "text": "The AWS Cloud Innovators Summit is a premier event bringing together cloud computing professionals, developers, and technology leaders to explore cutting-edge innovations in cloud architecture, AI/ML, and serverless technologies."
+            },
+            "components": []
+          },
+          {
+            "id": "907b5006-0d92-4651-93f5-8efa094880e0",
+            "type": "Section",
+            "data": {
+              "direction": "col"
+            },
+            "components": [
+              {
+                "id": "a5b4444b-8a49-4f90-beda-cc1bab738ed0",
+                "type": "Heading",
+                "data": {
+                  "text": "What to expect?",
+                  "level": "h3"
+                },
+                "components": []
+              },
+              {
+                "id": "2b8c6f32-68b5-4907-a7fe-ecae98aba9d6",
+                "type": "Paragraph",
+                "data": {
+                  "text": "- A mix of general and technical talks and discussions.\n- Networking opportunities and connecting with other community members and projects.\n- Drinks, pizza, cake and snacks 🍕 🍺 🍷"
+                },
+                "components": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "99d980f7-f3f7-4420-9585-6cfde349acb2",
+        "type": "SpeakerList",
+        "data": {
+          "title": "Featured Speakers"
+        },
+        "components": [
+          {
+            "id": "de0f7ab4-72ea-4f21-9bdf-b0769dca7c6f",
+            "type": "SpeakerCard",
+            "data": {
+              "name": "Dr. Jane Doe",
+              "title": "VP of Engineering",
+              "image": "..."
+            },
+            "components": []
+          }
+        ]
+      },
+      {
+        "id": "e663dc38-204b-4792-afa0-bb8e22000c81",
+        "type": "SessionSchedule",
+        "data": {
+          "title": "Session Schedule"
+        },
+        "components": [
+          {
+            "id": "6ed62255-c4fb-4496-9b42-fdbdce851d6a",
+            "type": "SessionCard",
+            "data": {
+              "title": "Building Serverless Applications",
+              "subtitle": "What is serverless?",
+              "description": "How to do it with AWS",
+              "from": "2025-10-26T10:00:00.000Z",
+              "to": "2025-10-26T11:00:00.000Z",
+              "room": "Ballroom A",
+              "speaker": {
+                "id": "dfed351e-0953-4d31-9856-1f56bcbfe939",
+                "name": "Dr. Jane Doe",
+                "title": "VP of Engineering, Example Corp",
+                "image": "..."
+              }
+            },
+            "components": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7f8a2c1e-9b3d-4e5f-a6c7-1d2e3f4g5h6i",
+    "name": "Premium Security & DevOps Layout",
+    "description": "Enhanced layout for security-focused and DevOps workshops with premium features",
+    "components": [
+      {
+        "id": "1a2b3c4d-5e6f-7890-abcd-ef1234567890",
+        "type": "Section",
+        "data": {
+          "direction": "col"
+        },
+        "components": [
+          {
+            "id": "2b3c4d5e-6f70-8901-bcde-f23456789012",
+            "type": "Heading",
+            "data": {
+              "text": "Premium Workshop Experience",
+              "level": "h2"
+            },
+            "components": []
+          },
+          {
+            "id": "3c4d5e6f-7080-9012-cdef-345678901234",
+            "type": "Paragraph",
+            "data": {
+              "text": "Dive deep into cloud security and DevOps excellence with hands-on workshops, expert-led sessions, and exclusive access to cutting-edge tools and methodologies."
+            },
+            "components": []
+          },
+          {
+            "id": "4d5e6f70-8090-1234-def0-456789012345",
+            "type": "Section",
+            "data": {
+              "direction": "row"
+            },
+            "components": [
+              {
+                "id": "5e6f7080-9012-3456-ef01-567890123456",
+                "type": "Paragraph",
+                "data": {
+                  "text": "🔒 Security Focus: Zero Trust, Compliance, Threat Detection"
+                },
+                "components": []
+              },
+              {
+                "id": "6f708090-1234-5678-f012-678901234567",
+                "type": "Paragraph",
+                "data": {
+                  "text": "⚙️ DevOps Excellence: CI/CD, Infrastructure as Code, Automation"
+                },
+                "components": []
+              },
+              {
+                "id": "70809012-3456-7890-0123-789012345678",
+                "type": "Paragraph",
+                "data": {
+                  "text": "🎯 Hands-on Labs: Practical exercises with real-world scenarios"
+                },
+                "components": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "8090a0b0-c0d0-e0f0-1234-567890abcdef",
+        "type": "SpeakerList",
+        "data": {
+          "title": "Security & DevOps Experts",
+          "subtitle": "Learn from industry leaders"
+        },
+        "components": [
+          {
+            "id": "90a0b0c0-d0e0-f012-3456-7890abcdef12",
+            "type": "SpeakerCard",
+            "data": {
+              "name": "Dr. Jane Doe",
+              "title": "Chief Security Officer - Zero Trust Architecture",
+              "image": "..."
+            },
+            "components": []
+          },
+          {
+            "id": "a0b0c0d0-e0f0-1234-5678-90abcdef1234",
+            "type": "SpeakerCard",
+            "data": {
+              "name": "John Smith",
+              "title": "Senior DevOps Engineer - Infrastructure as Code",
+              "image": "..."
+            },
+            "components": []
+          }
+        ]
+      },
+      {
+        "id": "b0c0d0e0-f012-3456-7890-abcdef123456",
+        "type": "SessionSchedule",
+        "data": {
+          "title": "Workshop Sessions",
+          "subtitle": "Intensive hands-on learning"
+        },
+        "components": [
+          {
+            "id": "c0d0e0f0-1234-5678-90ab-cdef12345678",
+            "type": "SessionCard",
+            "data": {
+              "title": "Zero Trust Implementation",
+              "subtitle": "Security Architecture Workshop",
+              "description": "Hands-on implementation of Zero Trust security models. Advanced level workshop requiring cloud security fundamentals.",
+              "from": "2025-11-15T09:00:00.000Z",
+              "to": "2025-11-15T10:30:00.000Z",
+              "room": "Security Lab A",
+              "speaker": {
+                "id": "dfed351e-0953-4d31-9856-1f56bcbfe939",
+                "name": "Dr. Jane Doe",
+                "title": "Chief Security Officer, SecureCloud Inc",
+                "image": "..."
+              }
+            },
+            "components": []
+          },
+          {
+            "id": "d0e0f012-3456-7890-abcd-ef123456789a",
+            "type": "SessionCard",
+            "data": {
+              "title": "Terraform Mastery",
+              "subtitle": "Infrastructure as Code Deep Dive",
+              "description": "Advanced Terraform patterns for AWS infrastructure. Intermediate level workshop with basic Terraform knowledge required.",
+              "from": "2025-11-15T11:00:00.000Z",
+              "to": "2025-11-15T12:30:00.000Z",
+              "room": "DevOps Lab B",
+              "speaker": {
+                "id": "c5d8a3ef-3391-4fbc-8ad1-07c5db391fa4",
+                "name": "John Smith",
+                "title": "Senior DevOps Engineer, CloudOps Pro",
+                "image": "..."
+              }
+            },
+            "components": []
+          }
+        ]
+      }
+    ]
+  }
+]
